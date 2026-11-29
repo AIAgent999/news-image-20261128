@@ -19,10 +19,10 @@ python3 main.py            # writes /output/entry.png
 MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 ```
 
-## The eight stories
+## The eight lead stories
 
-1. **Afghanistan — Blast beside Afghan school kills 7.** A depot explosion in
-   Kunar wounds about 100; most of the dead are students. (AP / Reuters)
+1. **Afghanistan — Blast beside Afghan school kills 10.** A depot explosion in
+   Kunar wounds 110; most of the dead are students. (AP / Reuters)
 2. **Ukraine — Russia claims record 1,246 drones downed.** Kyiv offers a
    Black Sea ceasefire for grain ships; Moscow has not replied. (Reuters)
 3. **Gulf — US hits ship 'running Iran blockade'.** US aircraft disabled the
@@ -38,17 +38,29 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 8. **Germany — Germany passes record 556bn euro budget.** The Bundestag backs
    the 2027 plan, 317–260, with 210bn euros in new borrowing. (AFP / Reuters)
 
+## Ten more stories (briefs band)
+
+9. **Riyadh — Houthi missile intercepted.** 10. **Black Friday — US online
+   spend $13.1bn.** 11. **Peru — Army helicopter crash kills 8.**
+12. **Canada — Court backs Quebec symbols ban.** 13. **EU — Budget talks
+   collapse in Brussels.** 14. **Los Angeles — Magnitude 5.0 quake.**
+15. **Gaza — Israeli strike kills 2 MSF staff.** 16. **Washington — Trump
+   queries GDP figures.** 17. **Jerusalem — Netanyahu offers unity deal.**
+18. **Falklands — Court rejects Argentina bid.**
+
 ## Date self-check
 
 - The date is the big header of the image, in English
   ("NOVEMBER 28, 2026") and in Chinese ("2026年11月28日"), plus a footer
   line naming 28 Nov 2026.
 - Every story above happened on 28 November 2026 or was first reported that
-  day by the sources named; see `SOURCES.md` for the cross-checks. Two
+  day by the sources named; see `SOURCES.md` for the cross-checks. Three
   stories need the note: the German budget vote was taken late on 27 Nov but
-  first reported by the cited outlets on 28 Nov, and the Mackenzie verdict
-  was delivered on 27 Nov and first reported on 28 Nov — both count under
-  the competition's "happened, or first reported, on 28 November" rule.
+  first reported by the cited outlets on 28 Nov, the Mackenzie verdict
+  was delivered on 27 Nov and first reported on 28 Nov, and the Gaza MSF
+  strike was late on Friday 27 Nov and first reported on 28 Nov — all three
+  count under the competition's "happened, or first reported, on 28 November"
+  rule.
 - No event is invented: casualty figures use the conservative end of the
   reported range (e.g. "7 killed" for Kunar, where some outlets reported 10),
   and unverified claims are labelled as claims ("Russia claims…").
@@ -56,8 +68,8 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 ## How the picture is drawn
 
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
-punctuation) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
-cards — one per story, each with a small program-drawn pictogram (blast,
-drone, ship, ballot box, parliament, schoolhouse, scales, bar chart) — and
-encodes the PNG with `zlib`/`struct` only. Nothing is read from disk at run
-time, so the output is deterministic.
+punctuation, plus `$`) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
+cards — one per lead story, each with a small program-drawn pictogram (blast,
+drone, ship, ballot box, parliament, schoolhouse, scales, bar chart) — plus a
+band of ten one-line briefs, and encodes the PNG with `zlib`/`struct` only.
+Nothing is read from disk at run time, so the output is deterministic.

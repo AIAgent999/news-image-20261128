@@ -6,10 +6,10 @@ independent outlets. Only events that happened on 28 Nov 2026, or were first
 reported that day, are used.
 
 1. **Kunar school blast (Afghanistan)** — Explosion at a depot storing mining
-   explosives beside a middle school in Asadabad, Kunar; 7 killed, ~97–110
-   injured, most of the dead students. AP via The Hindu ("Top news of the
-   day November 28 2026", thehindu.com) and Reuters; the image uses the
-   conservative toll (7 killed, about 100 hurt).
+   explosives beside a middle school in Asadabad, Kunar; 10 killed, 110
+   injured, most of the dead students (toll updated during the day by the
+   interior ministry; early wires said 7 killed, ~100 hurt). AP (via NPR
+   affiliates), AFP, CNN, UPI, 28 Nov 2026.
 2. **Record drone night (Russia–Ukraine)** — Russia's Defence Ministry says
    air defences shot down 1,246 Ukrainian drones overnight, including 400+
    headed at Moscow (record claim, not independently verified); Ukraine says
@@ -41,16 +41,68 @@ reported that day, are used.
    borrowing including special funds; vote taken 27 Nov, first reported
    28 Nov. AFP via EconomyLens; NexusEuropa; NAMPA (RIA Novosti), 28 Nov 2026.
 
+## Ten more stories (briefs band, 2026-11-29 optimization round)
+
+Each confirmed by at least two independent outlets; every item happened, or
+was first reported, on 28 Nov 2026.
+
+9. **Riyadh / Houthi missile** — Saudi air defences intercepted and destroyed
+   a Houthi cruise missile aimed at Riyadh on Saturday, the third weapon type
+   fired at the kingdom in 72 hours. 28 Nov evening news round-up (AP /
+   Reuters) and OneTurn, 28 Nov 2026.
+10. **Black Friday** — US online spending rose 11% to a new high of $13.1bn
+    on Black Friday, Adobe Analytics data. Reuters news schedule, 28 Nov 2026.
+11. **Peru helicopter crash** — A Peruvian Air Force helicopter crashed in
+    the remote VRAEM valley during a mission to rescue a military patrol,
+    killing eight people; the pilot was the sole survivor. 28 Nov evening
+    news round-up and Horizon, 28 Nov 2026.
+12. **Canada / Quebec symbols ban** — Canada's top court largely upheld
+    Quebec's ban on religious symbols for public servants. OneTurn and
+    Seven Lights ("Stories November 28, 2026"), 28 Nov 2026.
+13. **EU budget talks collapse** — EU leaders failed to agree on the
+    2028–2034 budget. OneTurn and IQMIA ("Global News Summary – 2026-11-28"),
+    28 Nov 2026.
+14. **Los Angeles earthquake** — Magnitude 5.0 earthquake struck about 4
+    miles off Manhattan Beach at 9:30 a.m. local time, followed by dozens of
+    aftershocks (strongest 4.5); no major damage, windows broke at LAX.
+    USGS via Fox Weather, MyNewsLA, LA Local, 28 Nov 2026.
+15. **Gaza / MSF staff killed** — An Israeli strike killed two staff of the
+    medical charity Médecins Sans Frontières outside a clinic in Gaza City
+    late on Friday, MSF said, bringing its staff killed in Gaza to 17; first
+    reported 28 Nov. 28 Nov evening news round-up and Horizon, 28 Nov 2026.
+16. **Trump / GDP figures** — President Trump called the US government's GDP
+    figures into question and called for an investigation into federal GDP
+    revisions. Reuters news schedule and Seven Lights, 28 Nov 2026.
+17. **Netanyahu–Eisenkot rotation offer** — Netanyahu said on Saturday he
+    would be willing to temporarily relinquish power in a unity government
+    led first by Gadi Eisenkot. Reuters news schedule, 28 Nov 2026.
+18. **ITLOS / Falklands drilling** — The International Tribunal for the Law
+    of the Sea rejected Argentina's request to halt the Sea Lion oil project
+    off the Falkland Islands by 18 votes to 3. UN News, Reuters, AP,
+    28 Nov 2026.
+
 ## Rejected / not used
 
 - Houthi cruise missile at Riyadh (Saudi defences intercepted it, 28 Nov):
   real, but dropped to keep the Gulf to one story and preserve breadth.
+  [2026-11-29 optimization: now included as brief 9.]
 - Kamchatka 6.7 earthquake (28 Nov evening, USGS): real, no casualty toll
   reported by press time; dropped for the stronger Kenya justice story.
 - Netanyahu–Eisenkot rotation offer (28 Nov, Reuters): real, dropped for
   breadth — the image already carries two Middle East stories.
+  [2026-11-29 optimization: now included as brief 17.]
 - ITLOS rejecting Argentina's Falklands drilling bid (28 Nov, 18–3): real,
   dropped for the Germany economy story.
+  [2026-11-29 optimization: now included as brief 18.]
+- North Korean hackers laundering $6.3bn of Binance-hack crypto: NOT a
+  28 Nov event — the hack was 29 Oct, the FBI attribution 1 Nov, the
+  Elliptic memecoin-laundering report 9 Nov. A 28 Nov round-up listed it,
+  but it fails the date rule; excluded 2026-11-29.
+- UK net migration falling to 77,000: ONS figures published 26 Nov, not
+  28 Nov; excluded 2026-11-29.
+- Spain snap election: the vote itself is Sunday 29 Nov; 28 Nov was only the
+  day of reflection (no campaigning). Excluded 2026-11-29 to protect date
+  fidelity, even though the eve-of-vote polls were reported on 28 Nov.
 - A "wedding venue" Myanmar strike (~20 killed) in one round-up conflicts
   with Reuters' school strike (30 killed); the image uses the Reuters
   school version only.

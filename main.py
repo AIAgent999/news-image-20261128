@@ -110,6 +110,7 @@ FONT = {
     ")": (".#...", "..#..", "...#.", "...#.", "...#.", "..#..", ".#..."),
     "&": (".##..", "#..#.", "#..#.", ".#...", "#.#.#", "#..#.", ".##.#"),
     "%": ("##..#", "##.#.", "...#.", "..#..", ".#...", "#.##.", "#..##"),
+    "$": ("..#..", ".####", "#.#.#", ".###.", "..#.#", "####.", "..#.."),
     "+": (".....", "..#..", "..#..", ".###.", "..#..", "..#..", "....."),
     "=": (".....", ".....", ".###.", ".....", ".###.", ".....", "....."),
     "_": (".....", ".....", ".....", ".....", ".....", ".....", "#####"),
@@ -402,8 +403,8 @@ ICONS = {
 # (tag, title, description, source, icon, accent, tint)
 STORIES = [
     ("AFGHANISTAN - DISASTER",
-     "Blast beside Afghan school kills 7",
-     "Depot blast in Kunar wounds about 100; most of the dead are students.",
+     "Blast beside Afghan school kills 10",
+     "Depot blast in Kunar wounds 110; most of the dead are students.",
      "AP / REUTERS", "blast", (179, 64, 46), (250, 232, 224)),
     ("UKRAINE - WAR",
      "Russia claims record 1,246 drones downed",
@@ -433,6 +434,21 @@ STORIES = [
      "Germany passes record 556bn euro budget",
      "Bundestag backs 2027 plan, 317-260, with 210bn euros in new borrowing.",
      "AFP / REUTERS", "chart", (71, 85, 105), (232, 236, 240)),
+]
+
+# Ten more 28 November stories, one line each: (tag, text).
+# Every item happened, or was first reported, on 28 Nov 2026; see SOURCES.md.
+BRIEFS = [
+    ("RIYADH", "Houthi missile intercepted"),
+    ("BLACK FRIDAY", "US online spend $13.1bn"),
+    ("PERU", "Army helicopter crash kills 8"),
+    ("CANADA", "Court backs Quebec symbols ban"),
+    ("EU", "Budget talks collapse in Brussels"),
+    ("LOS ANGELES", "Magnitude 5.0 quake"),
+    ("GAZA", "Israeli strike kills 2 MSF staff"),
+    ("WASHINGTON", "Trump queries GDP figures"),
+    ("JERUSALEM", "Netanyahu offers unity deal"),
+    ("FALKLANDS", "Court rejects Argentina bid"),
 ]
 
 
@@ -487,6 +503,20 @@ def png_bytes(cv):
             + chunk(b"IEND", b""))
 
 
+def draw_briefs(cv, y0):
+    draw_text_center(cv, W // 2, y0,
+                     "ALSO ON 28 NOVEMBER - TEN MORE STORIES", 2, NAVY)
+    mx, gap = 16, 12
+    cw = (W - 2 * mx - gap) // 2
+    for i, (tag, text) in enumerate(BRIEFS):
+        col, row = i % 2, i // 2
+        x = mx + col * (cw + gap)
+        y = y0 + 22 + row * 16
+        cv.fill_rect(x, y + 3, 8, 8, GOLD)
+        tx = draw_text(cv, x + 14, y, tag + ": ", 2, NAVY)
+        draw_text(cv, tx, y, text, 2, BODY)
+
+
 # --------------------------------------------------------------------- main
 def build():
     cv = Canvas(W, H, PAPER)
@@ -505,17 +535,20 @@ def build():
         else:
             draw_glyph(cv, cx, 98, ch, 2, GOLD)
         cx += (glyph_w(ch) + 1) * 2
-    # story grid: 2 columns x 4 rows
+    # story grid: 2 columns x 4 rows (cards 170 tall, grid ends y=882)
     mx, my, gap = 16, 166, 12
     cw = (W - 2 * mx - gap) // 2
-    ch_ = (996 - my - 3 * gap) // 4
+    ch_ = 170
     for i, story in enumerate(STORIES):
         gx = mx + (i % 2) * (cw + gap)
         gy = my + (i // 2) * (ch_ + gap)
         draw_card(cv, gx, gy, cw, ch_, story)
+    # briefs band: ten more stories, two columns
+    cv.hline(16, 890, W - 32, DIVIDER)
+    draw_briefs(cv, 898)
     # footer
     draw_text_center(cv, W // 2, 1006,
-                     "Sources: Reuters - AP - The Hindu - Xinhua - AAP - AFP  |  28 Nov 2026",
+                     "Sources: Reuters - AP - AFP - USGS - Xinhua - AAP - The Hindu  |  28 Nov 2026",
                      2, GREY)
     return png_bytes(cv)
 
