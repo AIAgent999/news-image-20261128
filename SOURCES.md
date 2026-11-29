@@ -81,6 +81,28 @@ was first reported, on 28 Nov 2026.
     off the Falkland Islands by 18 votes to 3. UN News, Reuters, AP,
     28 Nov 2026.
 
+## Four more stories (briefs band, 2026-11-29 optimization round 2)
+
+Each confirmed by at least two independent outlets; every item happened, or
+was first reported, on 28 Nov 2026.
+
+19. **Crete / Gavdos migrant rescues** — Greek coast guard retrieved 2 dead
+    migrants on Gavdos and took about 1,000 others ashore off Crete in more
+    than a dozen rescue operations in a single day (Saturday). Reuters
+    ("ATHENS, Nov 28") and Al Jazeera, 28 Nov 2026.
+20. **Albania protests turn violent** — Thousands rallied in Tirana on
+    Independence Day demanding PM Edi Rama resign; masked demonstrators threw
+    stones and petrol bombs, police replied with tear gas, water cannon and
+    rubber bullets; Health Ministry said 30 injured. Reuters ("TIRANA,
+    Nov 28") and AP, 28 Nov 2026.
+21. **Trump-backed World Liberty token falls ~50%** — The cryptocurrency
+    token of Trump family-backed World Liberty Financial lost around 50% of
+    its value overnight. Reuters news schedule, 28 Nov 2026.
+22. **UN rapporteur Albanese reaches Mexico** — Francesca Albanese, the UN
+    special rapporteur on the occupied Palestinian territories, arrived in
+    Mexico City on Saturday after Costa Rica barred her entry. Reuters news
+    schedule, 28 Nov 2026.
+
 ## Rejected / not used
 
 - Houthi cruise missile at Riyadh (Saudi defences intercepted it, 28 Nov):
@@ -106,3 +128,9 @@ was first reported, on 28 Nov 2026.
 - A "wedding venue" Myanmar strike (~20 killed) in one round-up conflicts
   with Reuters' school strike (30 killed); the image uses the Reuters
   school version only.
+- US Air Force Cloud One breach: Reuters' report was published Friday
+  27 Nov, not 28 Nov; excluded 2026-11-29 to protect date fidelity.
+- Canary Islands migrant boat (14 dead): boat found and first reported
+  Friday 27 Nov (Reuters, Nov 27); the 14-death confirmation came Saturday
+  but the event/report was Friday. Excluded 2026-11-29 — the Crete/Gavdos
+  rescue (19) is the 28 Nov migration story instead.

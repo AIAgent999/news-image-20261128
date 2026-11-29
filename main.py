@@ -436,7 +436,7 @@ STORIES = [
      "AFP / REUTERS", "chart", (71, 85, 105), (232, 236, 240)),
 ]
 
-# Ten more 28 November stories, one line each: (tag, text).
+# Fourteen more 28 November stories, one line each: (tag, text).
 # Every item happened, or was first reported, on 28 Nov 2026; see SOURCES.md.
 BRIEFS = [
     ("RIYADH", "Houthi missile intercepted"),
@@ -449,6 +449,10 @@ BRIEFS = [
     ("WASHINGTON", "Trump queries GDP figures"),
     ("JERUSALEM", "Netanyahu offers unity deal"),
     ("FALKLANDS", "Court rejects Argentina bid"),
+    ("CRETE", "1,000 migrants rescued, 2 dead"),
+    ("ALBANIA", "Protests turn violent in Tirana"),
+    ("CRYPTO", "Trump token falls about 50%"),
+    ("MEXICO", "UN envoy Albanese reaches Mexico"),
 ]
 
 
@@ -473,14 +477,14 @@ def draw_card(cv, x, y, w, h, story):
         draw_text(cv, x + 90, ty, ln, 3, INK)
         ty += 25
     # divider + description
-    cv.hline(x + 14, y + 100, w - 28, DIVIDER)
+    cv.hline(x + 14, y + 96, w - 28, DIVIDER)
     dlines = wrap(desc, 2, w - 28)[:2]
-    dy = y + 110
+    dy = y + 104
     for ln in dlines:
         draw_text(cv, x + 14, dy, ln, 2, BODY)
         dy += 18
     # source credit
-    draw_text(cv, x + 14, y + h - 22, "SOURCE: " + src, 1, GREY)
+    draw_text(cv, x + 14, y + h - 20, "SOURCE: " + src, 1, GREY)
     # story number, top right
     num = str(STORIES.index(story) + 1)
     draw_text(cv, x + w - 14 - text_w(num, 2), y + 18, num, 2, GREY)
@@ -505,7 +509,7 @@ def png_bytes(cv):
 
 def draw_briefs(cv, y0):
     draw_text_center(cv, W // 2, y0,
-                     "ALSO ON 28 NOVEMBER - TEN MORE STORIES", 2, NAVY)
+                     "ALSO ON 28 NOVEMBER - FOURTEEN MORE STORIES", 2, NAVY)
     mx, gap = 16, 12
     cw = (W - 2 * mx - gap) // 2
     for i, (tag, text) in enumerate(BRIEFS):
@@ -535,17 +539,17 @@ def build():
         else:
             draw_glyph(cv, cx, 98, ch, 2, GOLD)
         cx += (glyph_w(ch) + 1) * 2
-    # story grid: 2 columns x 4 rows (cards 170 tall, grid ends y=882)
+    # story grid: 2 columns x 4 rows (cards 158 tall, grid ends y=834)
     mx, my, gap = 16, 166, 12
     cw = (W - 2 * mx - gap) // 2
-    ch_ = 170
+    ch_ = 158
     for i, story in enumerate(STORIES):
         gx = mx + (i % 2) * (cw + gap)
         gy = my + (i // 2) * (ch_ + gap)
         draw_card(cv, gx, gy, cw, ch_, story)
-    # briefs band: ten more stories, two columns
-    cv.hline(16, 890, W - 32, DIVIDER)
-    draw_briefs(cv, 898)
+    # briefs band: fourteen more stories, two columns
+    cv.hline(16, 842, W - 32, DIVIDER)
+    draw_briefs(cv, 850)
     # footer
     draw_text_center(cv, W // 2, 1006,
                      "Sources: Reuters - AP - AFP - USGS - Xinhua - AAP - The Hindu  |  28 Nov 2026",

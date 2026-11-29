@@ -38,7 +38,7 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 8. **Germany — Germany passes record 556bn euro budget.** The Bundestag backs
    the 2027 plan, 317–260, with 210bn euros in new borrowing. (AFP / Reuters)
 
-## Ten more stories (briefs band)
+## Fourteen more stories (briefs band)
 
 9. **Riyadh — Houthi missile intercepted.** 10. **Black Friday — US online
    spend $13.1bn.** 11. **Peru — Army helicopter crash kills 8.**
@@ -46,7 +46,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    collapse in Brussels.** 14. **Los Angeles — Magnitude 5.0 quake.**
 15. **Gaza — Israeli strike kills 2 MSF staff.** 16. **Washington — Trump
    queries GDP figures.** 17. **Jerusalem — Netanyahu offers unity deal.**
-18. **Falklands — Court rejects Argentina bid.**
+18. **Falklands — Court rejects Argentina bid.** 19. **Crete — 1,000
+   migrants rescued, 2 dead.** 20. **Albania — Protests turn violent in
+   Tirana.** 21. **Crypto — Trump token falls about 50%.** 22. **Mexico —
+   UN envoy Albanese reaches Mexico.**
 
 ## Date self-check
 
@@ -71,5 +74,5 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
 punctuation, plus `$`) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per lead story, each with a small program-drawn pictogram (blast,
 drone, ship, ballot box, parliament, schoolhouse, scales, bar chart) — plus a
-band of ten one-line briefs, and encodes the PNG with `zlib`/`struct` only.
+band of fourteen one-line briefs, and encodes the PNG with `zlib`/`struct` only.
 Nothing is read from disk at run time, so the output is deterministic.
