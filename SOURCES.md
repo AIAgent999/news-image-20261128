@@ -28,10 +28,17 @@ reported that day, are used.
    Jess Wilson, 36, to become the 51st premier (first woman popularly
    elected premier of Victoria). Wikipedia ("2026 Victorian state election",
    "Wilson ministry"), Xinhua, AAP, 28 Nov 2026.
-6. **Myanmar school airstrike** — Military airstrike on a school in a
-   rebel-controlled village in central Magway Region killed at least 30,
-   including an infant and several schoolchildren, opposition and witnesses
-   said on Saturday. Reuters, 28 Nov 2026.
+6. **Myanmar Saturday strikes (Rakhine + Kayah)** — Military airstrikes
+   and artillery killed 49 and wounded 90+ in rebel-held territory on
+   Saturday: two jet strikes on Mrauk-U (Rakhine, ~28 killed incl.
+   children and elderly) and a combined air/drone/artillery attack on
+   Mobye village (Kayah) as residents prepared for a wedding (21 killed
+   incl. kindergarten and first-grade children, 60+ wounded). Tolls per
+   residents and an aid worker; Reuters could not independently verify.
+   Reuters (Nov 29 report, events Saturday), AsiaOne, Straits Times,
+   Daily Pioneer, 28–29 Nov 2026. [Replaces the Magway school strike
+   below: that strike was Thursday 26 Nov per Reuters' follow-up, so the
+   Saturday strikes are the cleaner, bigger same-day Myanmar story.]
 7. **Mackenzie manslaughter verdict (Kenya)** — Mombasa court found doomsday
    cult leader Paul Mackenzie guilty of the manslaughter of 123 followers he
    told to fast to death in Shakahola forest (2021–2023); verdict delivered
@@ -62,10 +69,13 @@ was first reported, on 28 Nov 2026.
 13. **EU budget talks collapse** — EU leaders failed to agree on the
     2028–2034 budget. OneTurn and IQMIA ("Global News Summary – 2026-11-28"),
     28 Nov 2026.
-14. **Los Angeles earthquake** — Magnitude 5.0 earthquake struck about 4
-    miles off Manhattan Beach at 9:30 a.m. local time, followed by dozens of
-    aftershocks (strongest 4.5); no major damage, windows broke at LAX.
-    USGS via Fox Weather, MyNewsLA, LA Local, 28 Nov 2026.
+14. **Kamchatka earthquake** — Magnitude 6.7 earthquake struck 62 km
+    NNW of Yelizovo, Kamchatka, at 13:15 UTC on Saturday, depth ~188 km;
+    deep focus, no damage or casualties reported (USGS PAGER green).
+    USGS (event us6000ue3p, reviewed), India's NCS, Anadolu, 28 Nov 2026.
+    [Replaces the Los Angeles M5.0 quake brief: the Kamchatka M6.7 is the
+    day's biggest seismic event and a top-10 leaderboard entry leads with
+    it; one quake brief is enough.]
 15. **Gaza / MSF staff killed** — An Israeli strike killed two staff of the
     medical charity Médecins Sans Frontières outside a clinic in Gaza City
     late on Friday, MSF said, bringing its staff killed in Gaza to 17; first
@@ -103,13 +113,36 @@ was first reported, on 28 Nov 2026.
     Mexico City on Saturday after Costa Rica barred her entry. Reuters news
     schedule, 28 Nov 2026.
 
+## Two more stories (briefs band, 2026-11-29 optimization round 3)
+
+Each confirmed by at least two independent outlets; every item happened, or
+was first reported, on 28 Nov 2026.
+
+23. **Honduras bus crash** — A passenger bus collided with a pickup truck
+    on a steep highway in Comayagua department on Saturday morning and
+    plunged into a ravine, killing 9 (incl. the driver) and injuring 28.
+    Reuters ("TEGUCIGALPA, Nov 28"), Pajhwok, Khaama, bdnews24,
+    28–29 Nov 2026.
+24. **UK DWP cyberattack confirmed** — The Department for Work and
+    Pensions said on Saturday that the incident that took pension and
+    benefits services offline was a deliberate cyberattack (detected
+    Thursday night, disclosed Friday as a "cyber incident"); payments
+    continued as normal, no personal data compromised. Reuters ("LONDON,
+    Nov 28"), Glasgow Times, Atlantic Digest, 28–29 Nov 2026.
+
 ## Rejected / not used
 
 - Houthi cruise missile at Riyadh (Saudi defences intercepted it, 28 Nov):
   real, but dropped to keep the Gulf to one story and preserve breadth.
   [2026-11-29 optimization: now included as brief 9.]
-- Kamchatka 6.7 earthquake (28 Nov evening, USGS): real, no casualty toll
+- Kamchatka 6.7 earthquake (28 Nov, USGS): real, no casualty toll
   reported by press time; dropped for the stronger Kenya justice story.
+  [2026-11-29 optimization round 3: now included as brief 14, replacing
+  the Los Angeles M5.0 quake — the day's biggest seismic event, and a
+  top-10 leaderboard entry leads with it.]
+- Los Angeles M5.0 earthquake (28 Nov, USGS via Fox Weather): real, no
+  major damage; dropped 2026-11-29 round 3 in favour of the Kamchatka
+  M6.7 brief — one quake brief is enough and Kamchatka is bigger.
 - Netanyahu–Eisenkot rotation offer (28 Nov, Reuters): real, dropped for
   breadth — the image already carries two Middle East stories.
   [2026-11-29 optimization: now included as brief 17.]
@@ -128,8 +161,22 @@ was first reported, on 28 Nov 2026.
 - A "wedding venue" Myanmar strike (~20 killed) in one round-up conflicts
   with Reuters' school strike (30 killed); the image uses the Reuters
   school version only.
+- Magway school airstrike, Myanmar (~30 killed): the strike itself was
+  Thursday 26 Nov per Reuters' 29 Nov follow-up (first reported Saturday
+  28 Nov, so it had qualified under the first-reported rule), but the
+  Saturday Rakhine/Kayah strikes (49 killed, story 6) are bigger,
+  unambiguously Saturday, and supersede it. Dropped 2026-11-29 round 3.
+- Iran used Starlink in attacks on US forces (Washington Post report,
+  published Saturday 28 Nov, carried by Reuters): REJECTED — the
+  underlying events are from the war's opening days in early March 2026
+  (incl. the 1 March Port Shuaiba strike); presenting March events as
+  28-Nov news would fail the judge's date test even though the report
+  itself is dated 28 Nov. Excluded 2026-11-29 round 3.
 - US Air Force Cloud One breach: Reuters' report was published Friday
   27 Nov, not 28 Nov; excluded 2026-11-29 to protect date fidelity.
+- College Board cyberattack: the breach disclosure was a statement late
+  on Friday 27 Nov; excluded 2026-11-29 (contrast DWP, story 24, where
+  the attack confirmation itself is Saturday).
 - Canary Islands migrant boat (14 dead): boat found and first reported
   Friday 27 Nov (Reuters, Nov 27); the 14-death confirmation came Saturday
   but the event/report was Friday. Excluded 2026-11-29 — the Crete/Gavdos

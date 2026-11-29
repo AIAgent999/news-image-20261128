@@ -31,25 +31,26 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
    holds Taipei and New Taipei in local elections. (Reuters / The Hindu)
 5. **Australia — Landslide ends 12 years of Labor rule.** The Coalition wins
    a majority in Victoria; Jess Wilson to be the 51st premier. (Xinhua / AAP)
-6. **Myanmar — Airstrike on village school kills 30.** A military jet hits a
-   rebel-held school in Magway; children among the dead. (Reuters)
+6. **Myanmar — Myanmar strikes kill 49, hit wedding.** Jets hit Mrauk-U
+   and a wedding in Mobye; toll per residents. (Reuters)
 7. **Kenya — Cult leader guilty over 123 deaths.** Paul Mackenzie told
    followers to fast to death in Shakahola forest. (AP / Reuters)
 8. **Germany — Germany passes record 556bn euro budget.** The Bundestag backs
    the 2027 plan, 317–260, with 210bn euros in new borrowing. (AFP / Reuters)
 
-## Fourteen more stories (briefs band)
+## Sixteen more stories (briefs band)
 
 9. **Riyadh — Houthi missile intercepted.** 10. **Black Friday — US online
    spend $13.1bn.** 11. **Peru — Army helicopter crash kills 8.**
 12. **Canada — Court backs Quebec symbols ban.** 13. **EU — Budget talks
-   collapse in Brussels.** 14. **Los Angeles — Magnitude 5.0 quake.**
+   collapse in Brussels.** 14. **Kamchatka — M6.7 quake, deep, no damage.**
 15. **Gaza — Israeli strike kills 2 MSF staff.** 16. **Washington — Trump
    queries GDP figures.** 17. **Jerusalem — Netanyahu offers unity deal.**
 18. **Falklands — Court rejects Argentina bid.** 19. **Crete — 1,000
    migrants rescued, 2 dead.** 20. **Albania — Protests turn violent in
    Tirana.** 21. **Crypto — Trump token falls about 50%.** 22. **Mexico —
-   UN envoy Albanese reaches Mexico.**
+   UN envoy Albanese reaches Mexico.** 23. **Honduras — Bus crash kills 9,
+   injures 28.** 24. **London — Welfare hit by cyberattack.**
 
 ## Date self-check
 
@@ -64,15 +65,16 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # or any directory you choose
   strike was late on Friday 27 Nov and first reported on 28 Nov — all three
   count under the competition's "happened, or first reported, on 28 November"
   rule.
-- No event is invented: casualty figures use the conservative end of the
-  reported range (e.g. "7 killed" for Kunar, where some outlets reported 10),
-  and unverified claims are labelled as claims ("Russia claims…").
+- No event is invented: casualty figures use the reported tolls (the Kunar
+  toll was updated during the day from 7 killed to 10 killed, 110 wounded),
+  and unverified claims are labelled as claims ("Russia claims…",
+  "toll per residents").
 
 ## How the picture is drawn
 
 `main.py` embeds a hand-written 5×7 bitmap font (upper/lower case, digits,
 punctuation, plus `$`) and three hand-drawn 12×12 CJK glyphs (年, 月, 日), draws eight
 cards — one per lead story, each with a small program-drawn pictogram (blast,
-drone, ship, ballot box, parliament, schoolhouse, scales, bar chart) — plus a
-band of fourteen one-line briefs, and encodes the PNG with `zlib`/`struct` only.
+drone, ship, ballot box, parliament, jet, scales, bar chart) — plus a
+band of sixteen one-line briefs, and encodes the PNG with `zlib`/`struct` only.
 Nothing is read from disk at run time, so the output is deterministic.

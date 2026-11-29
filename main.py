@@ -393,10 +393,26 @@ def icon_chart(cv, ox, oy, ink):
     cv.triangle([(ox + 56, oy + 14), (ox + 48, oy + 14), (ox + 56, oy + 22)], GOLD)
 
 
+def icon_jet(cv, ox, oy, ink):
+    # top-view fighter jet: nose, fuselage, swept main wings, tail wings
+    cv.triangle([(ox + 32, oy + 2), (ox + 26, oy + 16), (ox + 38, oy + 16)], ink)
+    cv.fill_rect(ox + 29, oy + 14, 6, 36, ink)
+    cv.poly([(ox + 32, oy + 20), (ox + 8, oy + 40), (ox + 15, oy + 46),
+             (ox + 32, oy + 32)], ink)
+    cv.poly([(ox + 32, oy + 20), (ox + 56, oy + 40), (ox + 49, oy + 46),
+             (ox + 32, oy + 32)], ink)
+    cv.poly([(ox + 32, oy + 44), (ox + 18, oy + 56), (ox + 24, oy + 60),
+             (ox + 32, oy + 52)], ink)
+    cv.poly([(ox + 32, oy + 44), (ox + 46, oy + 56), (ox + 40, oy + 60),
+             (ox + 32, oy + 52)], ink)
+    cv.disc(ox + 32, oy + 24, 3, GOLD)
+
+
 ICONS = {
     "blast": icon_blast, "drone": icon_drone, "ship": icon_ship,
     "ballot": icon_ballot, "parliament": icon_parliament,
     "school": icon_school, "scales": icon_scales, "chart": icon_chart,
+    "jet": icon_jet,
 }
 
 # ------------------------------------------------------------------ stories
@@ -423,9 +439,9 @@ STORIES = [
      "Coalition wins a majority in Victoria; Jess Wilson to be 51st premier.",
      "XINHUA / AAP", "parliament", (47, 125, 50), (226, 240, 227)),
     ("MYANMAR - CONFLICT",
-     "Airstrike on village school kills 30",
-     "Military jet hits a rebel-held school in Magway; children among the dead.",
-     "REUTERS", "school", (194, 65, 12), (250, 233, 220)),
+     "Myanmar strikes kill 49, hit wedding",
+     "Jets hit Mrauk-U and a wedding in Mobye; toll per residents.",
+     "REUTERS", "jet", (194, 65, 12), (250, 233, 220)),
     ("KENYA - JUSTICE",
      "Cult leader guilty over 123 deaths",
      "Paul Mackenzie told followers to fast to death in Shakahola forest.",
@@ -444,7 +460,7 @@ BRIEFS = [
     ("PERU", "Army helicopter crash kills 8"),
     ("CANADA", "Court backs Quebec symbols ban"),
     ("EU", "Budget talks collapse in Brussels"),
-    ("LOS ANGELES", "Magnitude 5.0 quake"),
+    ("KAMCHATKA", "M6.7 quake, deep, no damage"),
     ("GAZA", "Israeli strike kills 2 MSF staff"),
     ("WASHINGTON", "Trump queries GDP figures"),
     ("JERUSALEM", "Netanyahu offers unity deal"),
@@ -453,6 +469,8 @@ BRIEFS = [
     ("ALBANIA", "Protests turn violent in Tirana"),
     ("CRYPTO", "Trump token falls about 50%"),
     ("MEXICO", "UN envoy Albanese reaches Mexico"),
+    ("HONDURAS", "Bus crash kills 9, injures 28"),
+    ("LONDON", "Welfare hit by cyberattack"),
 ]
 
 
@@ -509,7 +527,7 @@ def png_bytes(cv):
 
 def draw_briefs(cv, y0):
     draw_text_center(cv, W // 2, y0,
-                     "ALSO ON 28 NOVEMBER - FOURTEEN MORE STORIES", 2, NAVY)
+                     "ALSO ON 28 NOVEMBER - SIXTEEN MORE STORIES", 2, NAVY)
     mx, gap = 16, 12
     cw = (W - 2 * mx - gap) // 2
     for i, (tag, text) in enumerate(BRIEFS):
