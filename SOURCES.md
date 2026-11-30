@@ -130,6 +130,43 @@ was first reported, on 28 Nov 2026.
     continued as normal, no personal data compromised. Reuters ("LONDON,
     Nov 28"), Glasgow Times, Atlantic Digest, 28–29 Nov 2026.
 
+## Four more stories (briefs band, 2026-11-30 optimization round 4, final)
+
+Each confirmed by at least two independent outlets; every item happened, or
+was first reported, on 28 Nov 2026. Layout reclaimed 32px by trimming lead
+cards 158→150px so the briefs band holds 20 items (28 stories total).
+
+25. **Palmeiras win Copa Libertadores** — Palmeiras beat Estudiantes
+    1-0 in the final at Estadio Centenario, Montevideo, on Saturday;
+    Ramon Sosa scored in the 52nd minute; fourth Libertadores crown,
+    Brazil's eighth straight. FIFA (published 28 Nov 22:00 UTC), ESPN,
+    Flashscore, The Analyst, 28 Nov 2026.
+26. **Shenzhou-23/24 crew handover** — The Shenzhou-23 and Shenzhou-24
+    crews held an in-orbit handover ceremony aboard Tiangong on Saturday;
+    Pakistani astronaut Muhammad Zeeshan Ali, the first foreign national
+    aboard Tiangong, returns with Shenzhou-23; Zhu Yangzhu stays for a
+    year-long mission. Xinhua/CMSA, People's Daily, 28 Nov 2026.
+27. **Macy's 100th parade marches on Saturday** — The 100th Macy's
+    Thanksgiving Day Parade marched on Saturday 28 Nov after a
+    nor'easter forced the first postponement in its 100-year history
+    (from Thursday 26 Nov); 100 balloons, 1,000 clowns. NBC, AP (via
+    LA Post), The Wrap, WHRO, 25–28 Nov 2026.
+28. **South Africa state funeral** — Former deputy president Phumzile
+    Mlambo-Ngcuka (71, South Africa's first woman deputy president and
+    former UN Women chief, died 20 Nov) was laid to rest at a Category 2
+    state funeral in eXesi, Eastern Cape, on Saturday; President
+    Ramaphosa delivered the eulogy. The Presidency, SAnews, SABC/eNCA
+    coverage, 28 Nov 2026.
+
+## Verified but not included (space)
+
+- MV Marsa Virgo piracy (28 Nov, UKMTO/AP/AFP): six armed men boarded
+  the Panama-flagged container ship in the Gulf of Aden at 06:30 GMT,
+  crew sheltered in the citadel, boarders left hours later, all 19 crew
+  safe. Real and verified, omitted only because the briefs band caps at
+  20 items and the Gulf/maritime slot is already held by the Pacific
+  Archer story (3).
+
 ## Rejected / not used
 
 - Houthi cruise missile at Riyadh (Saudi defences intercepted it, 28 Nov):
